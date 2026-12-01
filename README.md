@@ -16,7 +16,6 @@ py -m venv .venv
 |---|---|
 | `ebsco/ebsco_metadata.py` | Record metadata via authenticated browser |
 | `ebsco/ebsco_keywords.py` | Permalink keyword recovery and DOI checks |
-| `ebsco/ebsco_pdf_extractor.py` | Keyword candidates from accessible PDFs |
 | `springer/springer_api.py` | DOI-based Springer API enrichment |
 | `springer/springer_metadata.py` | Article metadata, volume and issue |
 | `web_of_science/wos_api_enrichment.py` | DOI and URL resolution, keyword enrichment |
