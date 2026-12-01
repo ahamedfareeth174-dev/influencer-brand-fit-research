@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.csv
+*.xlsx
+*.pdf
+*.tmp
+*.extracted.txt
+*.png
+*browser_profile*/
+*profile*/
+ebsco_pdfs/
+data/
+outputs/
